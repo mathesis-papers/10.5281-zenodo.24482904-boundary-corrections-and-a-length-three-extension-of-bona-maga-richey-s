@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "bonamagarichey-2026-extremal-frequency",
-  "version": 2,
-  "repository_url": "https://github.com/mathesis-papers/bonamagarichey-2026-extremal-frequency",
-  "site_url": "https://papers.trureturing.org/bonamagarichey-2026-extremal-frequency/",
   "doi": "10.5281/zenodo.24482905",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/bonamagarichey-2026-extremal-frequency",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/bonamagarichey-2026-extremal-frequency/",
   "slides": [],
-  "visualizations": []
+  "version": 2,
+  "visualizations": [],
+  "work": "bonamagarichey-2026-extremal-frequency"
 }
